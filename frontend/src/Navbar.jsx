@@ -21,6 +21,7 @@ const Navbar = () => {
           to="/" 
           className={`nav-item ${isActive('/') ? 'active' : ''}`}
         >
+<<<<<<< HEAD
           <Building size={20} />
           <span>FACILITY HUB</span>
         </Link>
@@ -34,6 +35,12 @@ const Navbar = () => {
         </Link>
 
 
+=======
+          <Calendar size={20} />
+          <span>BOOKING A RESOURCE</span>
+        </Link>
+
+>>>>>>> 25453e0cb34d25f53d11174dcfb1e07f2fd693c0
         <Link 
           to="/navigation" 
           className={`nav-item ${isActive('/navigation') ? 'active' : ''}`}

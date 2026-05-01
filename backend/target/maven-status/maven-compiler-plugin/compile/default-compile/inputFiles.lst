@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 C:\Users\user\Downloads\PAF_ASSIGNMENT_66-main(1)\PAF_ASSIGNMENT_66-main\backend\src\main\java\com\smartcampus\SmartCampusHubApplication.java
 C:\Users\user\Downloads\PAF_ASSIGNMENT_66-main(1)\PAF_ASSIGNMENT_66-main\backend\src\main\java\com\smartcampus\booking\model\Booking.java
 C:\Users\user\Downloads\PAF_ASSIGNMENT_66-main(1)\PAF_ASSIGNMENT_66-main\backend\src\main\java\com\smartcampus\booking\service\BookingService.java
@@ -13,3 +14,11 @@ C:\Users\user\Downloads\PAF_ASSIGNMENT_66-main(1)\PAF_ASSIGNMENT_66-main\backend
 C:\Users\user\Downloads\PAF_ASSIGNMENT_66-main(1)\PAF_ASSIGNMENT_66-main\backend\src\main\java\com\smartcampus\booking\controller\BookingController.java
 C:\Users\user\Downloads\PAF_ASSIGNMENT_66-main(1)\PAF_ASSIGNMENT_66-main\backend\src\main\java\com\smartcampus\booking\model\Resource.java
 C:\Users\user\Downloads\PAF_ASSIGNMENT_66-main(1)\PAF_ASSIGNMENT_66-main\backend\src\main\java\com\smartcampus\booking\model\BookingStatus.java
+=======
+D:\javabfacility\backend\src\main\java\com\smartcampus\backend\SmartCampusApplication.java
+D:\javabfacility\backend\src\main\java\com\smartcampus\backend\service\ResourceService.java
+D:\javabfacility\backend\src\main\java\com\smartcampus\backend\repository\ResourceRepository.java
+D:\javabfacility\backend\src\main\java\com\smartcampus\backend\util\DataInitializer.java
+D:\javabfacility\backend\src\main\java\com\smartcampus\backend\controller\ResourceController.java
+D:\javabfacility\backend\src\main\java\com\smartcampus\backend\model\Resource.java
+>>>>>>> 25453e0cb34d25f53d11174dcfb1e07f2fd693c0
